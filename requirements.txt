@@ -1,0 +1,28 @@
+# Backend API & ASGI Server
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+httpx
+
+# Dashboard & Visualization
+streamlit
+plotly
+
+# Machine Learning & Data Processing
+scikit-learn
+pandas
+numpy
+joblib
+
+# LLM Integration
+groq
+
+# Configuration & Environment
+python-dotenv
+
+# Testing
+pytest
+
+# Note: SQLite persistence uses Python's built-in sqlite3 module.
